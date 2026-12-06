@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CS2 Skins Tracker - Вход</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1 class="header__logo title">CS2 Skins Tracker</h1>
+    <nav class="nav">
+            <a class="nav__link" href="index.html">Главная</a>
+            <a class="nav__link" href="skins.html">Скины</a>
+            <a class="nav__link" href="about.html">О сайте</a>
+            <a class="nav__link nav__link_active" href="login.html">Вход</a>
+    </nav>
+</header>
+
+<main class="page">
+    <h2 class="title title_page">Вход</h2>
+    <p class="page__text">Учебная форма входа.</p>
+
+    <form class="form" id="login-form" method="post" novalidate>
+        <div class="form__field">
+            <label class="form__label" for="login">Логин</label>
+            <input class="form__input" type="text" id="login" name="login" aria-describedby="login-hint"
+                   placeholder="Например, s1mple" required>
+            <small class="form__hint" id="login-hint" aria-live="polite">Введи логин.</small>
+        </div>
+
+        <div class="form__field">
+            <label class="form__label" for="email">Email</label>
+            <input class="form__input" type="email" id="email" name="email" aria-describedby="email-hint"
+                   placeholder="you@example.com" required>
+            <small class="form__hint" id="email-hint" aria-live="polite">Введи корректный email.</small>
+        </div>
+
+        <div class="form__field">
+            <label class="form__label" for="password">Пароль</label>
+            <input class="form__input" type="password" id="password" name="password" aria-describedby="password-hint"
+                   placeholder="Не меньше 6 символов" required>
+            <small class="form__hint" id="password-hint" aria-live="polite">Пароль должен содержать не меньше 6 символов.</small>
+        </div>
+
+        <div class="form__field">
+            <label class="form__label" for="weapon">Любимое оружие</label>
+            <select class="form__input" id="weapon" name="weapon" aria-describedby="weapon-hint">
+                <option value="AK-47">AK-47</option>
+                <option value="AWP">AWP</option>
+                <option value="M4A4">M4A4</option>
+                <option value="USP-S">USP-S</option>
+            </select>
+            <small class="form__hint" id="weapon-hint" aria-live="polite">Выбери любимое оружие.</small>
+        </div>
+
+        <div class="form__field form__field_checkbox">
+            <input class="form__checkbox" type="checkbox" id="agree" name="agree" required aria-describedby="agree-hint">
+            <label class="form__label" for="agree">Согласен на обработку персональных данных</label>
+        </div>
+
+        <small class="form__hint" id="agree-hint" aria-live="polite">Подтверди согласие.</small>
+
+        <button class="form__button" type="submit">Войти</button>
+        <p class="form__status" id="form-status" role="status"></p>
+    </form>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 CS2 Skins Tracker</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
